@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/projects/layout,_N_T_/projects/yeida-authority-plots/layout,_N_T_/projects/yeida-authority-plots/page,_N_T_/projects/yeida-authority-plots/"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/4a17a474cd84bc4ed758e4eb7630bd3cde77b49bd5efa31445a6e31257a5ecb0/$/projects/yeida-authority-plots",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/projects/yeida-authority-plots/page"
+    },
+    "isFallback": false
+  }
+}

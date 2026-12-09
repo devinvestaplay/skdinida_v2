@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/projects/layout,_N_T_/projects/skd-anandvan/layout,_N_T_/projects/skd-anandvan/page,_N_T_/projects/skd-anandvan/"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/d89de6f9de16c04f96b84b955fa4f79ec0bc75035f9a6ede78e09b8864a7292e/$/projects/skd-anandvan",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/projects/skd-anandvan/page"
+    },
+    "isFallback": false
+  }
+}

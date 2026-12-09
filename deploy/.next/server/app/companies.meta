@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/companies/layout,_N_T_/companies/page,_N_T_/companies/"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/545628cd408bc17c49a200e23db034f049fa3f0cce4e14824ddc6ef7a8e18842/$/companies",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/companies/page"
+    },
+    "isFallback": false
+  }
+}

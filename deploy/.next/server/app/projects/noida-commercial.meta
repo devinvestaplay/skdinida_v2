@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/projects/layout,_N_T_/projects/noida-commercial/layout,_N_T_/projects/noida-commercial/page,_N_T_/projects/noida-commercial/"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/36bc3d4c908f02eba61c71ba24b5cd907edac31a72843ae00c22982b71423ca5/$/projects/noida-commercial",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/projects/noida-commercial/page"
+    },
+    "isFallback": false
+  }
+}

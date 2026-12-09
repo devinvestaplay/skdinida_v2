@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/delivered-projects/layout,_N_T_/delivered-projects/page,_N_T_/delivered-projects/"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/fb4be65210140e33f40a0e06311fb82106fcf34f9988ed31ef9c5102c2879c7a/$/delivered-projects",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/delivered-projects/page"
+    },
+    "isFallback": false
+  }
+}

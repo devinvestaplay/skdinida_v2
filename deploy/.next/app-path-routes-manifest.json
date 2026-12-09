@@ -1,0 +1,17 @@
+{
+  "/favicon.ico/route": "/favicon.ico",
+  "/_not-found/page": "/_not-found",
+  "/page": "/",
+  "/about/page": "/about",
+  "/delivered-projects/page": "/delivered-projects",
+  "/collaborations/page": "/collaborations",
+  "/leadership/page": "/leadership",
+  "/companies/page": "/companies",
+  "/privacy-policy/page": "/privacy-policy",
+  "/contact/page": "/contact",
+  "/projects/skd-anandvan/page": "/projects/skd-anandvan",
+  "/projects/page": "/projects",
+  "/testimonials/page": "/testimonials",
+  "/projects/noida-commercial/page": "/projects/noida-commercial",
+  "/projects/yeida-authority-plots/page": "/projects/yeida-authority-plots"
+}
